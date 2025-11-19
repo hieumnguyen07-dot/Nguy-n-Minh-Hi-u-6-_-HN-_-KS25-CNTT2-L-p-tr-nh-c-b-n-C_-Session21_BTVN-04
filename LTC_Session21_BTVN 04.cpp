@@ -16,7 +16,7 @@ int main() {
 		
 		printf("Nhap ten sach: ");
 		fgets(books[i].title, sizeof(books[i].title), stdin);
-		books[i].title[strcspn(books[i].title, "\n")] = '\o';
+		books[i].title[strcspn(books[i].title, "\n")] = '\0';
 		
 		printf("Nhap ten tac gia: ");
 		fgets(books[i].author, sizeof(books[i].author), stdin);
@@ -36,3 +36,4 @@ int main() {
 	
 	return 0; 
 }
+
